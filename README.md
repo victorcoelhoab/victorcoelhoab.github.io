@@ -16,7 +16,7 @@ Não edite `index.html` nem `en/index.html` à mão: o `build.py` os reescreve.
 
 | Arquivo | Função |
 | --- | --- |
-| `conteudo.json` | Bio, vínculos, pesquisa, publicações, trajetória e dados dos "100 eleitores" |
+| `conteudo.json` | Bio, vínculos, pesquisa, publicações, artigos na imprensa e trajetória |
 | `build.py` | Gera as duas páginas, as referências (ABNT e APA) e o BibTeX. Os rótulos da interface ficam aqui, em `UI` |
 | `assets/style.css` | Cores, tipografia e layout |
 | `assets/app.js` | Interações |
