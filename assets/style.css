@@ -77,7 +77,7 @@ h1 { font-size: clamp(3.6rem, 10.5vw, 8.6rem); font-weight: 900; line-height: .8
 .abertura .botao { background: var(--rosa); border-color: var(--rosa); color: var(--tinta); }
 .abertura .botao.vazado { background: transparent; border-color: var(--branco); color: var(--branco); }
 .abertura .botao:hover { background: var(--branco); border-color: var(--branco); color: var(--tinta); }
-.foto { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; align-self: stretch; }
+.foto { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; align-self: stretch; }
 
 /* Sobre */
 .sobre .dentro { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(36px, 5vw, 80px); }
@@ -177,7 +177,7 @@ h1 { font-size: clamp(3.6rem, 10.5vw, 8.6rem); font-weight: 900; line-height: .8
   .abertura .dentro, .sobre .dentro, .pesquisa article { grid-template-columns: minmax(0, 1fr); }
   .abertura .dentro { gap: 0; padding-right: 0; }
   .apresenta { padding: 40px var(--lado) 36px 0; }
-  .foto { aspect-ratio: 5 / 4; height: auto; width: 82%; justify-self: end; }
+  .foto { aspect-ratio: 1; object-position: 50% 38%; height: auto; width: 82%; justify-self: end; }
   .pub, .imprensa li { grid-template-columns: minmax(0, 1fr); }
   .repete .ano { display: none; }
   .filtros input[type=search] { max-width: none; }

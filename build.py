@@ -24,7 +24,7 @@ UI = {
         "nav": [("pesquisa", "Pesquisa"), ("publicacoes", "Publicações"), ("imprensa", "Imprensa"), ("trajetoria", "Trajetória"), ("contato", "Contato")],
         "nav_rotulo": "Seções",
         "ver_pub": "Ver publicações", "cv": "Baixar CV (PDF)",
-        "foto": "Retrato de Victor Coelho, de camisa xadrez, diante de um espelho d’água",
+        "foto": "Retrato de Victor Coelho, sorrindo, de óculos e camisa polo preta, diante de um espelho d’água",
         "sobre": "Sobre mim",
         "pe_titulo": "Pesquisa",
         "pu_titulo": "Publicações",
@@ -48,7 +48,7 @@ UI = {
         "nav": [("pesquisa", "Research"), ("publicacoes", "Publications"), ("imprensa", "Press"), ("trajetoria", "Background"), ("contato", "Contact")],
         "nav_rotulo": "Sections",
         "ver_pub": "See publications", "cv": "Download CV (PDF)",
-        "foto": "Portrait of Victor Coelho in a checked shirt, standing in front of a reflecting pool",
+        "foto": "Portrait of Victor Coelho, smiling, in glasses and a black polo shirt, in front of a reflecting pool",
         "sobre": "About me",
         "pe_titulo": "Research",
         "pu_titulo": "Publications",
@@ -260,7 +260,7 @@ def pagina(L, previa=False):
 <p class="frase">{e(P["frase"][L])}</p>
 <p class="botoes"><a class="botao" href="#publicacoes">{t["ver_pub"]}</a> <a class="botao vazado" href="{b}cv/resume.pdf">{t["cv"]}</a></p>
 </div>
-<img class="foto" src="{b}images/profile.jpg" width="640" height="640" alt="{e(t["foto"])}">
+<img class="foto" src="{b}images/profile.jpg" width="1200" height="1600" alt="{e(t["foto"])}">
 </div>
 </section>
 
