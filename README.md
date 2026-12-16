@@ -1,115 +1,26 @@
-# Este website foi baseado no modelo abaixo
+# victorcoelhoab.github.io
 
-# Rodrigo Dal Ben - Personal Website
+Site pessoal de Victor Alberto Bueno Coelho, em português (`/`) e inglês (`/en/`).
 
-This repository hosts the personal website of Rodrigo Dal Ben, showcasing his professional work, research, and portfolio in data science and health outcomes research.
+## Como atualizar
 
-🔗 **Live Site**: [https://roddalben.github.io](https://roddalben.github.io)
+1. Edite os textos em `conteudo.json`. Cada campo tem uma versão `pt` e uma `en`.
+2. Rode `python3 build.py`. Não é preciso instalar nada além do Python 3.
+3. Envie as mudanças para o `main`. O GitHub Pages publica em poucos minutos.
 
-## About
+Para ver antes de publicar, rode `python3 -m http.server` nesta pasta e abra `http://localhost:8000`.
 
-This website serves as a professional portfolio and online presence for Rodrigo Dal Ben, featuring:
+Não edite `index.html` nem `en/index.html` à mão: o `build.py` os reescreve.
 
-- **About Me**: Professional background and technical expertise
-- **Experience**: Career highlights and positions
-- **Education**: Academic credentials and certifications
-- **Portfolio**: Data science projects and research work
-- **Publications**: Academic publications and research contributions
-- **CV/Resume**: Downloadable professional resume
+## Arquivos
 
-## Technology Stack
+| Arquivo | Função |
+| --- | --- |
+| `conteudo.json` | Bio, vínculos, pesquisa, publicações, trajetória e dados dos "100 eleitores" |
+| `build.py` | Gera as duas páginas, as referências (ABNT e APA) e o BibTeX. Os rótulos da interface ficam aqui, em `UI` |
+| `assets/style.css` | Cores, tipografia e layout |
+| `assets/app.js` | Interações |
+| `images/profile.jpg` | Foto |
+| `cv/resume.pdf` | Currículo em PDF. Para atualizar, substitua o arquivo mantendo o nome |
 
-This website is built with:
-
-- **[Quarto](https://quarto.org/)**: An open-source scientific and technical publishing system
-- **HTML/CSS**: Custom styling with `styles.css`
-- **GitHub Pages**: Hosting platform
-- **R**: Used for generating resume PDF
-
-## Project Structure
-
-```
-.
-├── index.qmd              # Main landing page
-├── _quarto.yml            # Quarto configuration
-├── styles.css             # Custom styles
-├── cv/                    # CV and resume files
-│   ├── resume.html        # Resume source
-│   └── resume.pdf         # Generated PDF resume
-├── portfolio/             # Portfolio projects
-│   └── index.qmd
-├── publications/          # Publications page
-│   └── index.qmd
-├── images/                # Images and assets
-├── docs/                  # Generated HTML site (output)
-└── generate_resume_pdf.R  # Script to generate resume PDF
-```
-
-## Local Development
-
-### Prerequisites
-
-- [Quarto CLI](https://quarto.org/docs/get-started/) installed
-- R (optional, for generating resume PDF)
-
-### Setup
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/RodDalBen/roddalben.github.io.git
-   cd roddalben.github.io
-   ```
-
-2. Preview the site locally:
-   ```bash
-   quarto preview
-   ```
-   This will start a local server and open the site in your browser.
-
-### Building the Site
-
-To build the site for production:
-
-```bash
-quarto render
-```
-
-The rendered HTML files will be generated in the `docs/` directory, which is configured for GitHub Pages deployment.
-
-## Deployment
-
-This site is automatically deployed to GitHub Pages from the `docs/` folder on the main branch. Any commits that modify content files will trigger a rebuild of the site.
-
-### Manual Deployment Steps
-
-1. Make changes to `.qmd` files or other content
-2. Run `quarto render` to build the site
-3. Commit and push changes to the main branch
-4. GitHub Pages will automatically serve the updated content from `docs/`
-
-## Updating Content
-
-- **Homepage**: Edit `index.qmd`
-- **Portfolio**: Add/edit projects in `portfolio/`
-- **Publications**: Update `publications/index.qmd`
-- **CV/Resume**: Modify `cv/resume.html` and regenerate PDF using `generate_resume_pdf.R`
-- **Styling**: Customize appearance in `styles.css`
-- **Site Configuration**: Modify navigation and settings in `_quarto.yml`
-
-## Resume PDF Generation
-
-To generate the resume PDF from the HTML source:
-
-```bash
-Rscript generate_resume_pdf.R
-```
-
-## License
-
-© Rodrigo Dal Ben. All rights reserved.
-
-## Contact
-
-- LinkedIn: [Rodrigo Dal Ben](https://www.linkedin.com/in/rodrigo-dal-ben-phd/)
-- GitHub: [@RodDalBen](https://github.com/RodDalBen)
-- ResearchGate: [Rodrigo Dal Ben](https://www.researchgate.net/profile/Rodrigo-Dal-Ben)
+A fonte Schibsted Grotesk é distribuída sob a SIL Open Font License (`assets/fonts/OFL.txt`).

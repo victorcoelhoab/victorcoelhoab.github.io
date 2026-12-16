@@ -1,0 +1,264 @@
+{
+  "_leia": "Edite os textos aqui e rode: python3 build.py. Em cada campo, pt é a versão em português e en a versão em inglês.",
+
+  "perfil": {
+    "nome": "Victor Coelho",
+    "nome_completo": "Victor Alberto Bueno Coelho",
+    "email": "victor.coelho@estudante.ufscar.br",
+    "frase": {
+      "pt": "Cientista político. Estudo como a religião molda o comportamento político e as atitudes diante da democracia.",
+      "en": "Political scientist. I study how religion shapes political behavior and attitudes toward democracy."
+    },
+    "bio": {
+      "pt": [
+        "Sou doutorando e mestre em Ciência Política pela Universidade Federal de São Carlos (UFSCar) e bacharel em Ciências Sociais pela mesma instituição. Em 2026 e 2027, sou pesquisador visitante no <a href=\"https://www.tcd.ie/triss/\">TRiSS</a> (Trinity Research in Social Sciences), no Trinity College Dublin.",
+        "Sou pesquisador do Instituto Nacional de Ciência e Tecnologia <a href=\"https://redem.tec.br/sobre/\">Representação e Legitimidade Democrática</a> (INCT ReDem). Trabalho com comportamento político, religião, psicologia política e métodos experimentais."
+      ],
+      "en": [
+        "I am a PhD candidate in Political Science at the Federal University of São Carlos (UFSCar), Brazil, where I also earned my master’s degree in Political Science and my bachelor’s degree in Social Sciences. In 2026 and 2027, I am a visiting researcher at <a href=\"https://www.tcd.ie/triss/\">TRiSS</a> (Trinity Research in Social Sciences), Trinity College Dublin.",
+        "I am a researcher at the National Institute of Science and Technology on <a href=\"https://redem.tec.br/sobre/\">Representation and Democratic Legitimacy</a> (INCT ReDem). I work on political behavior, religion, political psychology and experimental methods."
+      ]
+    },
+    "vinculos": [
+      {
+        "titulo": { "pt": "Supervisão", "en": "Supervisors" },
+        "itens": [
+          { "nome": "Gizem Arikan", "url": "https://www.tcd.ie/political-science/about/people/academic-staff/arikang/", "nota": { "pt": "Trinity College Dublin", "en": "Trinity College Dublin" } },
+          { "nome": "Gabriel Casalecchi", "url": "", "nota": { "pt": "UFSCar", "en": "UFSCar" } }
+        ]
+      },
+      {
+        "titulo": { "pt": "Grupos de pesquisa", "en": "Research groups" },
+        "itens": [
+          { "nome": "VOX", "url": "http://dgp.cnpq.br/dgp/espelhogrupo/1057008839504749", "nota": { "pt": "Centro de Estudos do Comportamento Político", "en": "Center for the Study of Political Behavior" } },
+          { "nome": "NEPPLA", "url": "", "nota": { "pt": "Núcleo de Estudos dos Partidos Políticos Latino-Americanos", "en": "Research Center on Latin American Political Parties" } }
+        ]
+      },
+      {
+        "titulo": { "pt": "Membro associado", "en": "Associate member" },
+        "itens": [
+          { "nome": "ABCP", "url": "https://cienciapolitica.org.br/", "nota": { "pt": "Associação Brasileira de Ciência Política", "en": "Brazilian Political Science Association" } },
+          { "nome": "ALACIP", "url": "https://alacip.org/", "nota": { "pt": "Associação Latino-Americana de Ciência Política", "en": "Latin American Political Science Association" } },
+          { "nome": "ISPP", "url": "https://ispp.org/", "nota": { "pt": "International Society of Political Psychology", "en": "International Society of Political Psychology" } }
+        ]
+      }
+    ],
+    "links": [
+      { "nome": "Lattes", "url": "http://lattes.cnpq.br/4244548410455671" },
+      { "nome": "ORCID", "url": "https://orcid.org/0000-0002-7840-0675" },
+      { "nome": "ResearchGate", "url": "https://www.researchgate.net/profile/Victor-Alberto-Coelho" },
+      { "nome": "LinkedIn", "url": "https://www.linkedin.com/in/victor-coelho-1706981b0/" },
+      { "nome": "GitHub", "url": "https://github.com/victorcoelhoab" }
+    ]
+  },
+
+  "pesquisa": [
+    {
+      "titulo": { "pt": "Evangélicos e atitudes democráticas", "en": "Evangelicals and democratic attitudes" },
+      "quando": { "pt": "Doutorado, desde 2025", "en": "PhD research, since 2025" },
+      "texto": {
+        "pt": "Investigo a relação entre a filiação evangélica e as atitudes diante da democracia no Brasil, e o papel que a forma de governo das igrejas tem nisso. A pesquisa continua a do mestrado, que perguntava se o que distingue os evangélicos é conservadorismo ou antidemocratismo.",
+        "en": "I investigate how evangelical affiliation relates to attitudes toward democracy in Brazil, and what role the way churches are governed plays in it. The project builds on my master’s thesis, which asked whether evangelicals stand out for conservatism or for opposition to democracy."
+      }
+    },
+    {
+      "titulo": { "pt": "Representação e legitimidade democrática", "en": "Representation and democratic legitimacy" },
+      "quando": { "pt": "INCT ReDem, projeto iniciado em 2022", "en": "INCT ReDem, project started in 2022" },
+      "texto": {
+        "pt": "Projeto nacional sobre a crise de legitimidade da democracia brasileira. Combina três eixos: a cultura política da população, o desenho das instituições e a qualidade das elites que governam.",
+        "en": "A national project on the legitimacy crisis of Brazilian democracy. It brings together three lines of work: the political culture of the population, the design of institutions and the quality of governing elites."
+      }
+    },
+    {
+      "titulo": { "pt": "Avanços e retrocessos democráticos na América do Sul", "en": "Democratic advances and setbacks in South America" },
+      "quando": { "pt": "Projeto iniciado em 2023", "en": "Project started in 2023" },
+      "texto": {
+        "pt": "Por que a desconfiança nas instituições cresce em países onde a democracia formal se consolidou? O projeto examina elites, cultura política e partidos com dados do ESEB, do Latinobarômetro e de outros surveys.",
+        "en": "Why does distrust of institutions grow in countries where formal democracy has taken hold? The project examines elites, political culture and parties using the Brazilian Election Study, Latinobarómetro and other surveys."
+      }
+    }
+  ],
+
+  "publicacoes": [
+    {
+      "tipo": "artigo", "ano": 2026,
+      "titulo": "Crentes em Deus, crentes na democracia? Como religiosos concebem e avaliam a democracia no Brasil",
+      "titulo_en": "Believers in God, believers in democracy? How religious people conceive of and evaluate democracy in Brazil",
+      "autores": [["Coelho", "Victor Alberto Bueno"], ["Filippini", "Antonio Augusto Surian Cera"]],
+      "veiculo": "Agenda Política", "volume": "13", "numero": "3", "paginas": "298-319",
+      "doi": "10.14244/agenda.2025.3.12",
+      "url": "https://doi.org/10.14244/agenda.2025.3.12",
+      "resumo": {
+        "pt": "Com o survey nacional do INCT ReDem de 2025, o artigo mostra que a religião explica pouco o que as pessoas entendem por democracia. Ela pesa mais na avaliação do regime, que é mais negativa entre evangélicos. O que cada um espera da democracia conta mais do que a identidade religiosa.",
+        "en": "Using the 2025 INCT ReDem national survey, the article shows that religion explains little of what people understand by democracy. It matters more for how they rate the regime, with evangelicals giving lower ratings. What people expect from democracy counts for more than religious identity."
+      }
+    },
+    {
+      "tipo": "artigo", "ano": 2025,
+      "titulo": "Ideologia não mobiliza? Determinantes da motivação para votar nas eleições municipais de 2024",
+      "titulo_en": "Does ideology mobilize? Determinants of voter motivation in the 2024 municipal elections",
+      "autores": [["Pradella", "Murilo Calafati"], ["Coelho", "Victor Alberto Bueno"], ["Carbono", "Julia do Carmo"], ["Pires", "Cristiane Ribeiro"]],
+      "veiculo": "ZIZ: Revista Discente de Ciência Política", "volume": "4", "numero": "2", "paginas": "e-004",
+      "url": "https://periodicos.uff.br/ziz/article/view/67841",
+      "resumo": {
+        "pt": "O que leva alguém a votar para prefeito quando o voto deixa de ser só obrigação? O artigo testa o peso da avaliação do governo local, da ideologia e do perfil sociodemográfico em capitais, cidades grandes e no interior.",
+        "en": "What makes someone vote for mayor when voting is more than an obligation? The article tests the weight of local government approval, ideology and sociodemographic profile in state capitals, large cities and smaller towns."
+      }
+    },
+    {
+      "tipo": "artigo", "ano": 2024,
+      "titulo": "Os eleitores evangélicos são mais conservadores e autoritários?",
+      "titulo_en": "Are evangelical voters more conservative and authoritarian?",
+      "autores": [["Casalecchi", "Gabriel Avila"], ["Coelho", "Victor Alberto Bueno"]],
+      "veiculo": "Argumentos", "volume": "21", "numero": "2", "paginas": "73-91",
+      "doi": "10.46551/issn.2527-2551v21n2p.73-91",
+      "url": "https://www.periodicos.unimontes.br/index.php/argumentos/article/view/7642",
+      "resumo": {
+        "pt": "Com dados do Estudo Eleitoral Brasileiro de 2022, o artigo conclui que evangélicos são mais conservadores do que católicos, pessoas de outras religiões e ateus, mas não necessariamente mais autoritários. Pentecostais e evangélicos históricos se distinguem nesse ponto.",
+        "en": "Drawing on the 2022 Brazilian Election Study, the article finds that evangelicals are more conservative than Catholics, people of other religions and atheists, but not necessarily more authoritarian. Pentecostals and historical evangelicals part ways on this point."
+      }
+    },
+    {
+      "tipo": "tese", "ano": 2025, "grau": "mestrado",
+      "titulo": "Atitudes democráticas e evangélicos no Brasil: conservadorismo ou antidemocratismo?",
+      "titulo_en": "Democratic attitudes and evangelicals in Brazil: conservatism or antidemocratism?",
+      "autores": [["Coelho", "Victor Alberto Bueno"]],
+      "veiculo": "Universidade Federal de São Carlos",
+      "nota": { "pt": "Dissertação de mestrado. Orientação de Gabriel Ávila Casalecchi e coorientação de Paul Charles Freston", "en": "Master’s thesis. Supervised by Gabriel Ávila Casalecchi and co-supervised by Paul Charles Freston" }
+    },
+    {
+      "tipo": "tese", "ano": 2022, "grau": "graduacao",
+      "titulo": "Efeitos da filiação religiosa sobre as atitudes democráticas e o autoritarismo no Brasil",
+      "titulo_en": "Effects of religious affiliation on democratic attitudes and authoritarianism in Brazil",
+      "autores": [["Coelho", "Victor Alberto Bueno"]],
+      "veiculo": "Universidade Federal de São Carlos",
+      "nota": { "pt": "Monografia de graduação. Orientação de Gabriel Ávila Casalecchi", "en": "Bachelor’s thesis. Supervised by Gabriel Ávila Casalecchi" }
+    },
+    {
+      "tipo": "congresso", "ano": 2025,
+      "titulo": "Democracia nas igrejas? Um pre-analysis plan sobre governo eclesiástico e comportamento político",
+      "titulo_en": "Democracy in churches? A pre-analysis plan on ecclesiastical government and political behavior",
+      "autores": [["Coelho", "Victor Alberto Bueno"]],
+      "veiculo": "VIII Workshop de Comportamento Político", "local": "Curitiba"
+    },
+    {
+      "tipo": "congresso", "ano": 2025,
+      "titulo": "O que jovens latino-americanos entendem ser democracia: variações segundo o contexto político",
+      "titulo_en": "What young Latin Americans understand democracy to be: variations across political contexts",
+      "autores": [["Pradella", "Murilo Calafati"], ["Coelho", "Victor Alberto Bueno"], ["Pires", "Cristiane Ribeiro"], ["Carbono", "Julia do Carmo"]],
+      "veiculo": "49º Encontro Anual da ANPOCS", "local": "Campinas"
+    },
+    {
+      "tipo": "congresso", "ano": 2025,
+      "titulo": "Transformações atitudinais e retrocesso democrático: uma análise em países em vias de autocratização",
+      "titulo_en": "Attitudinal change and democratic backsliding: an analysis of autocratizing countries",
+      "autores": [["Coelho", "Victor Alberto Bueno"], ["Carbono", "Julia do Carmo"]],
+      "veiculo": "VIII Workshop de Comportamento Político", "local": "Curitiba"
+    },
+    {
+      "tipo": "congresso", "ano": 2025,
+      "titulo": "Beyond the vote: values, political sophistication, and support for democracy among Brazilian evangelicals",
+      "titulo_en": "",
+      "autores": [["Coelho", "Victor Alberto Bueno"], ["Casalecchi", "Gabriel Avila"]],
+      "veiculo": "XI Congreso WAPOR Latinoamérica", "local": ""
+    },
+    {
+      "tipo": "congresso", "ano": 2023,
+      "titulo": "Quão democráticos são os cristãos brasileiros? Efeitos da filiação religiosa sobre as atitudes democráticas",
+      "titulo_en": "How democratic are Brazilian Christians? Effects of religious affiliation on democratic attitudes",
+      "autores": [["Coelho", "Victor Alberto Bueno"], ["Casalecchi", "Gabriel Avila"]],
+      "veiculo": "47º Encontro Anual da ANPOCS", "local": "Campinas"
+    },
+    {
+      "tipo": "congresso", "ano": 2023,
+      "titulo": "Conservadorismo e antidemocratismo entre evangélicos brasileiros",
+      "titulo_en": "Conservatism and antidemocratism among Brazilian evangelicals",
+      "autores": [["Coelho", "Victor Alberto Bueno"]],
+      "veiculo": "VI Semana de Ciência Política da UFSCar", "local": "São Carlos"
+    },
+    {
+      "tipo": "congresso", "ano": 2022,
+      "titulo": "Determinantes de atitudes democráticas entre católicos e evangélicos no Brasil",
+      "titulo_en": "Determinants of democratic attitudes among Catholics and evangelicals in Brazil",
+      "autores": [["Coelho", "Victor Alberto Bueno"], ["Casalecchi", "Gabriel Avila"]],
+      "veiculo": "XXVIII Congresso de Iniciação Científica", "local": ""
+    },
+    {
+      "tipo": "congresso", "ano": 2021,
+      "titulo": "Católicos e evangélicos não são todos iguais: efeitos da filiação religiosa sobre a participação política e o autoritarismo no Brasil",
+      "titulo_en": "Catholics and evangelicals are not all alike: effects of religious affiliation on political participation and authoritarianism in Brazil",
+      "autores": [["Coelho", "Victor Alberto Bueno"], ["Casalecchi", "Gabriel Avila"]],
+      "veiculo": "9ª Edição da Compolítica", "local": "",
+      "url": "https://www.compolitica.org.br/anais-2021/"
+    },
+    {
+      "tipo": "congresso", "ano": 2021,
+      "titulo": "Efeitos da filiação religiosa sobre as atitudes democráticas no Brasil",
+      "titulo_en": "Effects of religious affiliation on democratic attitudes in Brazil",
+      "autores": [["Coelho", "Victor Alberto Bueno"], ["Casalecchi", "Gabriel Avila"]],
+      "veiculo": "V Semana de Pós-Graduação em Ciência Política da UFSCar", "local": "São Carlos"
+    }
+  ],
+
+  "trajetoria": {
+    "inicio": 2018,
+    "fim": 2027,
+    "grupos": [
+      {
+        "titulo": { "pt": "Formação", "en": "Education" },
+        "itens": [
+          { "de": 2018, "ate": 2022, "nome": { "pt": "Bacharelado em Ciências Sociais", "en": "BA in Social Sciences" }, "nota": { "pt": "UFSCar", "en": "UFSCar" } },
+          { "de": 2023, "ate": 2025, "nome": { "pt": "Mestrado em Ciência Política", "en": "MA in Political Science" }, "nota": { "pt": "UFSCar", "en": "UFSCar" } },
+          { "de": 2025, "ate": null, "nome": { "pt": "Doutorado em Ciência Política", "en": "PhD in Political Science" }, "nota": { "pt": "UFSCar", "en": "UFSCar" } },
+          { "de": 2026, "ate": 2027, "destaque": true, "nome": { "pt": "Pesquisador visitante", "en": "Visiting researcher" }, "nota": { "pt": "TRiSS, Trinity College Dublin", "en": "TRiSS, Trinity College Dublin" } }
+        ]
+      },
+      {
+        "titulo": { "pt": "Bolsas", "en": "Fellowships" },
+        "itens": [
+          { "de": 2020, "ate": 2021, "nome": { "pt": "Iniciação científica", "en": "Undergraduate research" }, "nota": { "pt": "CNPq", "en": "CNPq" } },
+          { "de": 2023, "ate": 2025, "nome": { "pt": "Mestrado", "en": "Master’s fellowship" }, "nota": { "pt": "CNPq", "en": "CNPq" } },
+          { "de": 2023, "ate": 2024, "nome": { "pt": "Catalyst", "en": "Catalyst" }, "nota": { "pt": "Logos and Cosmos Initiative, John Templeton Foundation", "en": "Logos and Cosmos Initiative, John Templeton Foundation" } },
+          { "de": 2025, "ate": null, "nome": { "pt": "Doutorado", "en": "PhD fellowship" }, "nota": { "pt": "CAPES", "en": "CAPES" } }
+        ]
+      },
+      {
+        "titulo": { "pt": "Pesquisa, docência e editoria", "en": "Research, teaching and service" },
+        "itens": [
+          { "de": 2024, "ate": null, "nome": { "pt": "Pesquisador", "en": "Researcher" }, "nota": { "pt": "INCT ReDem", "en": "INCT ReDem" } },
+          { "de": 2024, "ate": null, "nome": { "pt": "Parecerista", "en": "Peer reviewer" }, "nota": { "pt": "Revista Agenda Política", "en": "Agenda Política (journal)" } },
+          { "de": 2024, "ate": 2024, "nome": { "pt": "Estágio docente", "en": "Teaching assistant" }, "nota": { "pt": "Política Brasileira Contemporânea, UFSCar", "en": "Contemporary Brazilian Politics, UFSCar" } },
+          { "de": 2025, "ate": null, "nome": { "pt": "Estágio docente", "en": "Teaching assistant" }, "nota": { "pt": "UFSCar", "en": "UFSCar" } },
+          { "de": 2025, "ate": 2025, "nome": { "pt": "Organização da VII Semana de Ciência Política", "en": "Organizer, 7th Political Science Week" }, "nota": { "pt": "UFSCar", "en": "UFSCar" } }
+        ]
+      }
+    ]
+  },
+
+  "eleitores": {
+    "artigo": "https://www.periodicos.unimontes.br/index.php/argumentos/article/view/7642",
+    "perguntas": [
+      {
+        "valor": 53.5,
+        "pergunta": { "pt": "Quantas concordam muito que a democracia é sempre preferível a qualquer outra forma de governo?", "en": "How many strongly agree that democracy is always preferable to any other form of government?" },
+        "comentario": { "pt": "Pouco mais da metade. O critério é exigente: só conta quem respondeu “concorda muito”.", "en": "Just over half. The bar is high: only those who answered “strongly agree” count." }
+      },
+      {
+        "valor": 36.7,
+        "pergunta": { "pt": "Quantas dizem que um golpe militar não se justifica nem com muito crime, nem com muita corrupção, nem com instabilidade política?", "en": "How many say a military coup is not justified by high crime, by widespread corruption or by political instability?" },
+        "comentario": { "pt": "A maioria admite um golpe em pelo menos uma das três situações.", "en": "Most people would accept a coup in at least one of the three situations." }
+      },
+      {
+        "valor": 23.2,
+        "pergunta": { "pt": "E quantas fazem as duas coisas: preferem sempre a democracia e rejeitam o golpe nas três situações?", "en": "And how many do both: always prefer democracy and reject a coup in all three situations?" },
+        "comentario": { "pt": "Menos de um em cada quatro. O artigo chama essa combinação de compromisso democrático.", "en": "Fewer than one in four. The article calls this combination democratic commitment." }
+      }
+    ],
+    "religioes": [
+      { "valor": 53.6, "pessoas": 54, "nome": { "pt": "Católicos", "en": "Catholics" } },
+      { "valor": 6.1, "pessoas": 6, "evangelico": true, "nome": { "pt": "Evangélicos históricos", "en": "Historical evangelicals" } },
+      { "valor": 19.8, "pessoas": 20, "evangelico": true, "nome": { "pt": "Evangélicos pentecostais", "en": "Pentecostal evangelicals" } },
+      { "valor": 20.5, "pessoas": 20, "nome": { "pt": "Outras religiões ou sem religião", "en": "Other religions or none" } }
+    ]
+  }
+}
