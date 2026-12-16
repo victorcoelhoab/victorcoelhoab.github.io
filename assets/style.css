@@ -95,6 +95,7 @@ h1 { font-size: clamp(3.6rem, 10.5vw, 8.6rem); font-weight: 900; line-height: .8
 .pesquisa h3 { font-size: clamp(1.35rem, 2.2vw, 1.75rem); font-weight: 750; letter-spacing: -.015em; }
 .pesquisa article p { max-width: 38em; }
 .quando { color: var(--suave); margin-bottom: 6px; }
+.creditos { margin-top: 12px; font-weight: 600; }
 
 /* Publicações */
 .publicacoes { background: var(--nevoa); }

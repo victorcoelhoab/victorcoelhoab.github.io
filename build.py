@@ -127,6 +127,13 @@ def link(nome, url):
     return f'<a href="{e(url)}">{e(nome)}</a>' if url else e(nome)
 
 
+def creditos(p, L):
+    c = f'<p class="creditos">{e(p["creditos"][L])}</p>' if p.get("creditos") else ""
+    if p.get("link"):
+        c += f'<p><a href="{e(p["link"]["url"])}">{e(p["link"][L])}</a></p>'
+    return c
+
+
 def publicacao(p, L, t):
     outro = ""
     if L == "en" and p.get("titulo_en"):
@@ -201,7 +208,7 @@ def pagina(L, previa=False):
         f'<div><dt>{e(g["titulo"][L])}</dt>' + "".join(f'<dd>{link(i["nome"], i["url"])} <span>{e(i["nota"][L])}</span></dd>' for i in g["itens"]) + "</div>"
         for g in P["vinculos"])
     linhas = "".join(
-        f'<article><h3>{e(p["titulo"][L])}</h3><div><p class="quando">{e(p["quando"][L])}</p><p>{e(p["texto"][L])}</p></div></article>' for p in C["pesquisa"])
+        f'<article><h3>{e(p["titulo"][L])}</h3><div><p class="quando">{e(p["quando"][L])}</p><p>{e(p["texto"][L])}</p>{creditos(p, L)}</div></article>' for p in C["pesquisa"])
     dados = {k: t[k] for k in ("copiado", "copia_falhou")}
     outro_url = t["outro_url"] + ("index.html" if previa else "")
     # Na primeira visita à página em português, quem usa o navegador em outro idioma vai para a versão em inglês.

@@ -25,8 +25,8 @@
       {
         "titulo": { "pt": "Supervisão", "en": "Supervisors" },
         "itens": [
-          { "nome": "Gizem Arikan", "url": "https://www.tcd.ie/political-science/about/people/academic-staff/arikang/", "nota": { "pt": "Trinity College Dublin", "en": "Trinity College Dublin" } },
-          { "nome": "Gabriel Casalecchi", "url": "", "nota": { "pt": "UFSCar", "en": "UFSCar" } }
+          { "nome": "Gabriel Casalecchi", "url": "", "nota": { "pt": "UFSCar", "en": "UFSCar" } },
+          { "nome": "Gizem Arikan", "url": "https://www.tcd.ie/political-science/about/people/academic-staff/arikang/", "nota": { "pt": "Trinity College Dublin", "en": "Trinity College Dublin" } }
         ]
       },
       {
@@ -58,6 +58,7 @@
   "pesquisa": [
     {
       "titulo": { "pt": "Quem influencia quem? Elites e eleitores em congregações evangélicas", "en": "Who influences whom? Elites and voters in evangelical congregations" },
+      "creditos": { "pt": "Orientador: Gabriel Ávila Casalecchi", "en": "Supervisor: Gabriel Ávila Casalecchi" },
       "quando": { "pt": "Doutorado, desde 2025", "en": "PhD research, since 2025" },
       "texto": {
         "pt": "A tese testa em que direção a influência política circula dentro das igrejas evangélicas no Brasil. São quatro experimentos de survey, um para cada caminho: do pastor para o fiel, entre os fiéis, dos fiéis para o pastor e entre pastores. Analiso também se essa influência muda conforme a forma de governo da igreja e a religiosidade dos fiéis.",
@@ -66,6 +67,8 @@
     },
     {
       "titulo": { "pt": "Representação e legitimidade democrática", "en": "Representation and democratic legitimacy" },
+      "creditos": { "pt": "Coordenação: Adriano Codato e Ednaldo Ribeiro", "en": "Coordinators: Adriano Codato and Ednaldo Ribeiro" },
+      "link": { "url": "https://redem.tec.br/", "pt": "Site do INCT ReDem", "en": "INCT ReDem website" },
       "quando": { "pt": "INCT ReDem, projeto iniciado em 2022", "en": "INCT ReDem, project started in 2022" },
       "texto": {
         "pt": "Projeto nacional sobre a crise de legitimidade da democracia brasileira. Combina três eixos: a cultura política da população, o desenho das instituições e a qualidade das elites que governam.",
@@ -74,6 +77,7 @@
     },
     {
       "titulo": { "pt": "Avanços e retrocessos democráticos na América do Sul", "en": "Democratic advances and setbacks in South America" },
+      "creditos": { "pt": "Coordenação: Maria do Socorro Sousa Braga", "en": "Coordinator: Maria do Socorro Sousa Braga" },
       "quando": { "pt": "Projeto iniciado em 2023", "en": "Project started in 2023" },
       "texto": {
         "pt": "Por que a desconfiança nas instituições cresce em países onde a democracia formal se consolidou? O projeto examina elites, cultura política e partidos com dados do ESEB, do Latinobarômetro e de outros surveys.",
