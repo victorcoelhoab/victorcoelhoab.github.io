@@ -100,7 +100,7 @@ p {{ orphans: 3; widows: 3; overflow-wrap: anywhere; }}
 {secao("Education",
   item("2025–present", "PhD in Political Science", UFSCAR + ".", "Dissertation: Who Influences Whom? Elites and Voters in Evangelical Congregations. Four survey experiments on political influence between pastors and congregants in Brazil.", "Supervisor: Gabriel Ávila Casalecchi. Visiting period at Trinity College Dublin supervised by Gizem Arikan."),
   item("2023–2025", "MSc in Political Science", UFSCAR + ".", "Thesis: Atitudes democráticas e evangélicos no Brasil: conservadorismo ou antidemocratismo? [Democratic attitudes and evangelicals in Brazil: conservatism or antidemocratism?]", "Supervisor: Gabriel Ávila Casalecchi. Co-supervisor: Paul Charles Freston."),
-  item("2018–2022", "BSc in Social Sciences", UFSCAR + ".", "Thesis: Efeitos da filiação religiosa sobre as atitudes democráticas e o autoritarismo no Brasil [Effects of religious affiliation on democratic attitudes and authoritarianism in Brazil].", "Supervisor: Gabriel Ávila Casalecchi. Co-supervisor: Paul Charles Freston."))}
+  item("2018–2022", "BSc in Social Sciences", UFSCAR + ".", "Thesis: Efeitos da filiação religiosa sobre as atitudes democráticas e o autoritarismo no Brasil [Effects of religious affiliation on democratic attitudes and authoritarianism in Brazil].", "Supervisor: Gabriel Ávila Casalecchi."))}
 {secao("Journal articles", *obras("artigo"))}
 {secao("Conference papers and presentations", *obras("congresso"))}
 {secao("Newspaper articles", *[imprensa(i) for i in sorted(C["imprensa"], key=lambda i: i["data"], reverse=True)])}
