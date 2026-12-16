@@ -21,6 +21,7 @@ Não edite `index.html` nem `en/index.html` à mão: o `build.py` os reescreve.
 | `assets/style.css` | Cores, tipografia e layout |
 | `assets/app.js` | Interações |
 | `images/profile.jpg` | Foto |
-| `cv/resume.pdf` | Currículo em PDF. Para atualizar, substitua o arquivo mantendo o nome |
+| `cv/resume.pdf` | Currículo em PDF. Para atualizar, rode `python3 cv/gerar_cv.py` (precisa do Google Chrome) ou substitua o arquivo mantendo o nome |
+| `cv/gerar_cv.py` | Texto e layout do currículo. Publicações e imprensa vêm de `conteudo.json` |
 
 A fonte Schibsted Grotesk é distribuída sob a SIL Open Font License (`assets/fonts/OFL.txt`).
