@@ -32,7 +32,7 @@
       {
         "titulo": { "pt": "Grupos de pesquisa", "en": "Research groups" },
         "itens": [
-          { "nome": "VOX", "url": "http://dgp.cnpq.br/dgp/espelhogrupo/1057008839504749", "nota": { "pt": "Centro de Estudos do Comportamento Político", "en": "Center for the Study of Political Behavior" } },
+          { "nome": "VOX", "url": "https://www.instagram.com/voxufscar/", "nota": { "pt": "Centro de Estudos do Comportamento Político", "en": "Center for the Study of Political Behavior" } },
           { "nome": "NEPPLA", "url": "", "nota": { "pt": "Núcleo de Estudos dos Partidos Políticos Latino-Americanos", "en": "Research Center on Latin American Political Parties" } }
         ]
       },
