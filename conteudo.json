@@ -221,8 +221,8 @@
       {
         "titulo": { "pt": "Formação", "en": "Education" },
         "itens": [
-          { "de": 2018, "ate": 2022, "nome": { "pt": "Bacharelado em Ciências Sociais", "en": "BA in Social Sciences" }, "nota": { "pt": "UFSCar", "en": "UFSCar" } },
-          { "de": 2023, "ate": 2025, "nome": { "pt": "Mestrado em Ciência Política", "en": "MA in Political Science" }, "nota": { "pt": "UFSCar", "en": "UFSCar" } },
+          { "de": 2018, "ate": 2022, "nome": { "pt": "Bacharelado em Ciências Sociais", "en": "BSc in Social Sciences" }, "nota": { "pt": "UFSCar", "en": "UFSCar" } },
+          { "de": 2023, "ate": 2025, "nome": { "pt": "Mestrado em Ciência Política", "en": "MSc in Political Science" }, "nota": { "pt": "UFSCar", "en": "UFSCar" } },
           { "de": 2025, "ate": null, "nome": { "pt": "Doutorado em Ciência Política", "en": "PhD in Political Science" }, "nota": { "pt": "UFSCar", "en": "UFSCar" } },
           { "de": 2026, "ate": 2027, "destaque": true, "nome": { "pt": "Pesquisador visitante", "en": "Visiting researcher" }, "nota": { "pt": "TRiSS, Trinity College Dublin", "en": "TRiSS, Trinity College Dublin" } }
         ]
