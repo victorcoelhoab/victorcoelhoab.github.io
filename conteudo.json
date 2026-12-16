@@ -242,8 +242,9 @@
         "itens": [
           { "de": 2024, "ate": null, "nome": { "pt": "Pesquisador", "en": "Researcher" }, "nota": { "pt": "INCT ReDem", "en": "INCT ReDem" } },
           { "de": 2024, "ate": null, "nome": { "pt": "Parecerista", "en": "Peer reviewer" }, "nota": { "pt": "Revista Agenda Política", "en": "Agenda Política (journal)" } },
+          { "de": 2026, "ate": null, "nome": { "pt": "Parecerista", "en": "Peer reviewer" }, "nota": { "pt": "Revista Ciencias Sociales y Religión", "en": "Ciencias Sociales y Religión (journal)" } },
           { "de": 2024, "ate": 2024, "nome": { "pt": "Estágio docente", "en": "Teaching assistant" }, "nota": { "pt": "Política Brasileira Contemporânea, UFSCar", "en": "Contemporary Brazilian Politics, UFSCar" } },
-          { "de": 2025, "ate": null, "nome": { "pt": "Estágio docente", "en": "Teaching assistant" }, "nota": { "pt": "UFSCar", "en": "UFSCar" } },
+          { "de": 2025, "ate": 2025, "nome": { "pt": "Estágio docente", "en": "Teaching assistant" }, "nota": { "pt": "Temas de Política Contemporânea II, UFSCar", "en": "Topics in Contemporary Politics II, UFSCar" } },
           { "de": 2025, "ate": 2025, "nome": { "pt": "Organização da VII Semana de Ciência Política", "en": "Organizer, 7th Political Science Week" }, "nota": { "pt": "UFSCar", "en": "UFSCar" } }
         ]
       }
